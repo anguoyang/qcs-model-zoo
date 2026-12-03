@@ -2,12 +2,16 @@
 
 **Independently measured models for the Qualcomm QCS6490 (Dragonwing RB3 Gen 2).**
 
-Qualcomm's AI Hub tells you which models are *supported*. This zoo tells you what they
-actually *measured* — every entry profiled on real RB3 Gen 2 silicon via AI Hub
-Workbench, under one stated protocol per entry, with job IDs you can look up. Failures
-are recorded as failures, with the root cause when known. Several entries are the
-first public RB3 measurements for their model; where upstream already publishes
-numbers, the card says so and states the protocol difference.
+Picking a model for a QCS6490 product? Qualcomm's AI Hub tells you which models are
+*supported* — it does not tell you how fast they run. This zoo does: every entry was
+profiled on real RB3 Gen 2 silicon via AI Hub Workbench, under one stated protocol
+per entry, with job IDs you can look up. Failures are recorded as failures, with the
+root cause when known.
+
+**The evidence:** 39 models across 13 task categories, one harness, one protocol.
+The GenAI entries (Qwen3-0.6B, Llama 3.2 1B) are the first public RB3 Gen 2
+measurements for those models; where upstream already publishes numbers, the card
+says so and states the protocol difference.
 
 ## The zoo
 
@@ -57,6 +61,10 @@ Full data (all precisions, runtimes, per-cell job IDs, failure notes):
 [qcs-bench leaderboard](https://github.com/anguoyang/qcs-bench) — `data/leaderboard.json` is the single source of truth;
 this table is generated from it by `gen_readme.py`. The Hugging Face shelf for the same
 collection: [qcs-model-zoo](https://huggingface.co/collections/anguoyang/qcs-model-zoo-6af6783416f932ebae149279).
+
+## Evaluation requests
+
+Need a model measured on QCS6490 for your own product, or help reproducing a number published here? Evaluation requests: https://site-ai-gateway.com/solutions/evaluation/ (handled by MicroMotion Labs, https://github.com/micromotion-labs)
 
 ## How entries are measured
 
