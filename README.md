@@ -64,7 +64,7 @@ collection: [qcs-model-zoo](https://huggingface.co/collections/anguoyang/qcs-mod
 
 ## Evaluation requests
 
-Need a model measured on QCS6490 for your own product, or help reproducing a number published here? Evaluation requests: https://site-ai-gateway.com/solutions/evaluation/ (handled by MicroMotion Labs, https://github.com/micromotion-labs)
+Need a model measured on QCS6490 for your own product, or help reproducing a number published here? Evaluation requests: https://forwarddeployedge.com/solutions/evaluation/ (handled by MicroMotion Labs, https://github.com/micromotion-labs)
 
 ## How entries are measured
 
